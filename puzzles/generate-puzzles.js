@@ -79,6 +79,7 @@ const SCRIPT_DIR  = path.dirname(fileURLToPath(import.meta.url));
 const OUTPUT_DIR  = SCRIPT_DIR;
 const DICT_PATH   = path.join(SCRIPT_DIR, '..', 'letterloaf_dict.txt');
 const FREQ_PATH   = path.join(SCRIPT_DIR, 'word_frequency.txt');
+const STATS_PATH  = path.join(SCRIPT_DIR, 'pair_stats.json');
 
 // GitHub repo details — used only as a fallback if the local dictionary is gone
 const GITHUB_REPO  = 'sirsigmund79/wordwich-puzzles';
@@ -109,6 +110,31 @@ const DAY_PROFILE = {
   5: { label: 'Hard',   reach: 0.67, anchorMin: 78, anchorMax: 94, minCeiling: 44, minTotal: 155 }, // Friday
   6: { label: 'Medium', reach: 0.50, anchorMin: 56, anchorMax: 72, minCeiling: 70, minTotal: 130 }, // Saturday
 };
+
+// ---------------------------------------------------------------------------
+// Calibration against real players (see README, "How difficulty works")
+// ---------------------------------------------------------------------------
+//
+// pair_stats.json holds what players actually scored on pairs already used:
+// the median and 90th-percentile round score. When a pair has been played by
+// at least HIST_MIN_PLAYERS people, its target comes from that p90, not from
+// the word-list estimate. Until Dec 2026 targets landed at about p90 x 1.0-1.05
+// on every weekday, so HIST_TARGET keeps each day's feel and only removes the
+// per-pair error (K-E: estimate 93, real p90 83; S-G: estimate 62, p90 66).
+const HIST_MIN_PLAYERS = 100;
+const HIST_TARGET = { 0: 1.05, 1: 0.95, 2: 1.0, 3: 1.0, 4: 1.03, 5: 1.05, 6: 1.0 };
+
+// Pairs nobody has played yet get the word-list ceiling with a correction
+// fitted to 165 played rounds (Oct 7 - Nov 30 2026): log(median/target)
+// against these features.
+//   DEEP_RANK  words rarer than this rank are ones most players never think of.
+//              A ceiling built from them (K-E: KETAMINE, KNAVE, KEYSTONE) was
+//              out of reach: fully-deep pairs scored ~12% under target.
+//   -ING / -ED endings are productive: players generate them on the fly far
+//              beyond what the frequency list credits, ~14% / ~9% over target.
+const DEEP_RANK = 10000;
+const DEEP_PENALTY = -0.117;
+const ENDING_BONUS = { G: 0.131, D: 0.088 };
 
 // Absolute floor for any round. A pair whose ceiling lands under this still
 // gets a playable target — it just stays small.
@@ -291,6 +317,14 @@ function analyzePair(startLetter, endLetter, dictionary, lex) {
     .slice(0, CEILING_WORDS)
     .reduce((sum, w) => sum + scoreWord(w), 0);
 
+  // Share of the ceiling that comes from words rarer than DEEP_RANK
+  const top = known.slice(0, CEILING_WORDS);
+  const deepShare = ceiling
+    ? top.filter(w => ranks.get(w) > DEEP_RANK).reduce((s, w) => s + scoreWord(w), 0) / ceiling
+    : 0;
+  const correction = Math.exp(DEEP_PENALTY * deepShare + (ENDING_BONUS[end] || 0));
+  const observed = lex.stats[`${start}-${end}`];
+
   // Count words by length bucket
   const byLength = {};
   for (const w of matching) {
@@ -306,6 +340,12 @@ function analyzePair(startLetter, endLetter, dictionary, lex) {
     knownCount: known.length,
     fullScore,
     ceiling,
+    deepShare,
+    correction,
+    // A p90 far above the median means a split crowd (Oct 11 H-M: median 23,
+    // p90 71), not a target most players can chase. Fall back to the estimate.
+    observed: observed && observed.players >= HIST_MIN_PLAYERS &&
+              observed.p90 <= 1.6 * observed.median ? observed : null,
     byLength,
     words: matching,
     known,             // familiar matches, most common first
@@ -429,12 +469,14 @@ function isTrioDuplicate(candidatePairs, existingTrios) {
 // A pair's target score, set by that pair's own reachable ceiling. This is the
 // whole point: three pairs on the same day get three different numbers.
 function perfectScoreFor(pairData, profile) {
-  const raw = Math.round(pairData.ceiling * profile.reach);
+  const raw = pairData.observed
+    ? Math.round(pairData.observed.p90 * HIST_TARGET[profile.dow])
+    : Math.round(pairData.ceiling * pairData.correction * profile.reach);
   return Math.max(MIN_ROUND_SCORE, Math.min(profile.anchorMax, raw));
 }
 
 function selectThreePairs(dateStr, pairIndex, recentPairs, existingTrios, rand) {
-  const profile = DAY_PROFILE[dowOf(dateStr)];
+  const profile = { ...DAY_PROFILE[dowOf(dateStr)], dow: dowOf(dateStr) };
 
   // Pairs rich enough for today, not used recently.
   const candidates = Object.values(pairIndex).filter(p =>
@@ -522,7 +564,7 @@ function computePassScore(perfectScore, rand) {
 // ---------------------------------------------------------------------------
 
 function assemblePuzzle(dateStr, selectedPairs, pairIndex, rand) {
-  const profile = DAY_PROFILE[dowOf(dateStr)];
+  const profile = { ...DAY_PROFILE[dowOf(dateStr)], dow: dowOf(dateStr) };
 
   const rounds = selectedPairs.map((pairData, i) => {
     const perfectScore = perfectScoreFor(pairData, profile);
@@ -623,7 +665,9 @@ async function main() {
 
   // Load dictionary and build pair index (expensive but runs only once)
   const dictionary = await loadDictionary();
-  const lexicon    = { ranks: loadFrequencyRanks() };
+  const stats      = fs.existsSync(STATS_PATH) ? JSON.parse(fs.readFileSync(STATS_PATH, 'utf8')).pairs : {};
+  console.log(`  Observed scores: ${Object.keys(stats).length} pairs (pair_stats.json).`);
+  const lexicon    = { ranks: loadFrequencyRanks(), stats };
   const pairIndex  = buildPairIndex(dictionary, lexicon);
 
   // Load all existing puzzles from the repo for constraint checking
@@ -691,7 +735,7 @@ async function main() {
 
     const profile = DAY_PROFILE[dowOf(dateStr)];
     const shape = puzzle.rounds
-      .map((r, i) => `${selectedPairs[i].pair} ${String(r.perfectScore).padStart(2)}`)
+      .map((r, i) => `${selectedPairs[i].pair} ${String(r.perfectScore).padStart(2)}${selectedPairs[i].observed ? '*' : ' '}`)
       .join('   ');
     console.log(
       `done — ${profile.label.padEnd(6)} total=${String(puzzle.maxScore).padStart(3)}   ${shape}`

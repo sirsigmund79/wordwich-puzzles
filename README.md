@@ -47,6 +47,43 @@ exceed it. So `32 / 57 / 90` in a single day is the intended shape, not a bug �
 the 32 is a genuinely barren pair. Tune all of this in `DAY_PROFILE` at the top
 of the script.
 
+### Calibrated against real players
+
+The ceiling is only an estimate, and it misjudges some pairs. K-E (Nov 29)
+got a target of 93 because its top 20 words reach deep into the rare end of
+the list (KETAMINE, KNAVE, KEYSTONE, KAMIKAZE…): no player reached it and the
+90th-percentile score was 83. S-G and E-G got 62, and players beat that easily,
+because -ING words are easy to produce even when the list ranks them rare.
+
+So the generator now sets targets in two ways:
+
+1. **Pairs already played** (listed in `puzzles/pair_stats.json`, with at least
+   100 players): the target is that pair's real 90th-percentile score times the
+   weekday's factor (`HIST_TARGET`: Mon 0.95, Tue/Wed/Sat 1.0, Thu 1.03,
+   Fri/Sun 1.05). These match where targets have sat compared with p90 so
+   far, so each weekday feels the same and only the per-pair error goes away.
+   A pair whose p90 is more than 1.6× its median falls back to the estimate.
+   The dry-run output marks these targets with `*`.
+2. **New pairs**: ceiling × reach × a correction fitted to 165 played rounds.
+   It is −11% for a ceiling built entirely from words rarer than rank 10,000,
+   +14% for pairs ending in G (-ING) and +9% for pairs ending in D (-ED).
+
+Refresh `pair_stats.json` every month or so; each refresh makes more targets
+data-based. Run this in the Letter Loaf Supabase project, then rebuild the file
+from the output (one entry per pair, keeping the latest date):
+
+```sql
+with w as (select puzzle_date d, score_id, upper(left(word,1))||'-'||upper(right(word,1)) pr,
+  case when length(word)>=8 then 11 when length(word)=7 then 7 when length(word)=6 then 4
+       when length(word)=5 then 2 when length(word)=4 then 1 else 0 end pts
+  from played_words where not is_archive and score_id is not null),
+r as (select d, pr, score_id, sum(pts) p from w group by 1,2,3)
+select d, pr, count(*) players,
+  percentile_cont(0.5) within group (order by p)::int median,
+  percentile_cont(0.9) within group (order by p)::int p90
+from r group by 1,2 having count(*) >= 20 order by d;
+```
+
 `puzzles/word_frequency.txt` feeds the generator: the game's own words ordered
 most-common-first, where line number is the familiarity rank. Drives ceilings.
 
