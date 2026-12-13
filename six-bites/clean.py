@@ -2,7 +2,11 @@
 The board depends only on which words are found, so the 64 subsets cover every state."""
 from datetime import date
 from itertools import combinations
-BAD = set("FUCK SHIT CUNT COCK DICK TWAT SLUT FAG FAGS NIGGA NIGGER KIKE SPIC CHINK DYKE WHORE RAPE RAPED RAPES PENIS CUM JIZZ PORN TITS WANK".split())
+# Never on a board, however long it takes to draw one without them.
+SEVERE = set("NIGGA NIGGER KIKE SPIC CHINK FAG FAGS DYKE RAPE RAPED RAPES RAPIST CUNT TWAT SLUT WHORE FUCK SHIT".split())
+# Crude but harmless. Avoided while a clean board is easy to find; allowed once it isn't.
+MILD = set("TITS COCK DICK PENIS CUM JIZZ PORN WANK".split())
+BAD = SEVERE | MILD
 
 def simulate(p, level, found):
     cols = []
@@ -18,15 +22,15 @@ def simulate(p, level, found):
         cols.append(live)
     return cols
 
-def bad_words(p, level):
+def bad_words(p, level, blocked=BAD):
     words = p['words']; hits = set()
     for k in range(6):
         for found in combinations(range(6), k):
             cols = simulate(p, level, set(found))
             L = {(c, r): t[0] for c, col in enumerate(cols) for r, t in enumerate(col)}
             def dfs(cell, s, seen):
-                if s in BAD and not any(s in w for w in words): hits.add(s)
-                if len(s) >= 6 or not any(b.startswith(s) for b in BAD): return
+                if s in blocked and not any(s in w for w in words): hits.add(s)
+                if len(s) >= 6 or not any(b.startswith(s) for b in blocked): return
                 c, r = cell
                 for dc in (-1, 0, 1):
                     for dr in (-1, 0, 1):

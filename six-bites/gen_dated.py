@@ -1,9 +1,11 @@
 """Six Bites: dated puzzles, Dec 3-17 2026. Each puzzle carries cut[7]; the date's weekday picks
 the column, so Monday skips the most filler and Sunday none. A board is redrawn until no
-reachable state at that date's difficulty can spell a slur or a crude word (clean.py)."""
+reachable state at that date's difficulty can spell a slur or a crude word (clean.py).
+Slurs and the like (SEVERE) are never allowed. Mild crude words are avoided for the first
+MILD_TRIES redraws, then tolerated, so a stubborn theme still gets a board."""
 import json, random, sys
 from generate import make2
-from clean import bad_words, level_for
+from clean import BAD, SEVERE, bad_words, level_for
 
 THEMES = {
  '2026-12-03': ('Breakfast table', ['BACON','WAFFLE','TOAST','SYRUP','OMELET','GRITS']),
@@ -23,6 +25,8 @@ THEMES = {
  '2026-12-17': ('On the farm',     ['TRACTOR','PIGLET','ROOSTER','STABLE','HORSE','SHEEP']),
 }
 
+MILD_TRIES = 40
+
 prev = {}
 try: prev = json.load(open('2026.json'))['days']
 except FileNotFoundError: pass
@@ -31,9 +35,9 @@ for d, (theme, words) in THEMES.items():
     p = prev.get(d)
     if p: p['theme'] = theme
     tries = 0
-    while not p or sorted(p['words']) != sorted(words) or bad_words(p, level_for(d)):
+    while not p or sorted(p['words']) != sorted(words) or bad_words(p, level_for(d), BAD if tries <= MILD_TRIES else SEVERE):
         tries += 1
-        if tries > 200: sys.exit(f'no clean board for {theme}')
+        if tries > 300: sys.exit(f'no clean board for {theme}')
         p = make2(theme, words, random.Random(f'{d}-{tries}')); p and p.pop('info')
     print(d, theme, 'kept' if not tries else f'redrawn x{tries}', file=sys.stderr)
     out[d] = p
