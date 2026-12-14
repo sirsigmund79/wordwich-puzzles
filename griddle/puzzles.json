@@ -19513,6 +19513,1111 @@
           "definitions": [{"word":"FINAL","pos":"noun","def":"(Canada, US, Philippines) A final examination; a test or examination given at the end of a term or class; the test that concludes a class."},{"word":"OILER","pos":"noun","def":"One who or that which oils."},{"word":"KENCH","pos":"noun","def":"A bin or enclosure in which fish or skins are salted."},{"word":"FLOCK","pos":"noun","def":"(collective) A number of birds together in a group, such as those gathered together for the purpose of migration."},{"word":"NYLON","pos":"noun","def":"Originally, the DuPont company trade name for polyamide, a copolymer whose molecules consist of alternating diamine and dicarboxylic acid monomers bonded together; now generically used for this type of polymer."},{"word":"LURCH","pos":"noun","def":"A sudden or unsteady movement."}]
         }
       ]
+    },
+    "2027-01-15": {
+      "griddleNumber": 320,
+      "puzzles": [
+        {
+          "id": 901,
+          "difficulty": "Easy",
+          "solutionGrid": [
+            ["H","U","M","I","D"],
+            ["U",null,"A",null,"W"],
+            ["M","O","R","S","E"],
+            ["O",null,"R",null,"L"],
+            ["R","O","Y","A","L"]
+          ],
+          "staticCells": [
+            [true,true,true,false,true],
+            [false,null,false,null,false],
+            [true,false,true,false,true],
+            [false,null,true,null,true],
+            [true,false,false,false,true]
+          ],
+          "words": ["HUMID","MORSE","ROYAL","HUMOR","MARRY","DWELL"],
+          "definitions": [{"word":"HUMID","pos":"adjective","def":"Containing perceptible moisture (usually describing air or atmosphere); damp; moist; somewhat wet or watery."},{"word":"MORSE","pos":"noun","def":"A clasp or fastening used to fasten a cope in the front, usually decorative."},{"word":"ROYAL","pos":"adjective","def":"Of or relating to a monarch or his (or her) family."},{"word":"HUMOR","pos":"noun","def":"US spelling of humour."},{"word":"MARRY","pos":"verb","def":"(intransitive) To enter into the conjugal or connubial state; to take a husband or a wife."},{"word":"DWELL","pos":"noun","def":"(engineering) A period of time in which a system or component remains in a given state."}]
+        },
+        {
+          "id": 902,
+          "difficulty": "Medium",
+          "solutionGrid": [
+            ["F","R","O","Z","E"],
+            ["R",null,"F",null,"X"],
+            ["U","N","F","I","T"],
+            ["I",null,"E",null,"R"],
+            ["T","E","R","R","A"]
+          ],
+          "staticCells": [
+            [true,false,false,true,false],
+            [true,null,true,null,true],
+            [true,false,true,false,false],
+            [true,null,false,null,false],
+            [true,true,false,true,true]
+          ],
+          "words": ["FROZE","UNFIT","TERRA","FRUIT","OFFER","EXTRA"],
+          "definitions": [{"word":"FROZE","pos":"verb","def":"simple past of freeze"},{"word":"UNFIT","pos":"adjective","def":"Not fit; not having the correct requirements."},{"word":"TERRA","pos":"noun","def":"(literary) Earth, soil, land, or ground as a physical surface."},{"word":"FRUIT","pos":"noun","def":"(botany) A product of fertilization in a plant, specifically:"},{"word":"OFFER","pos":"noun","def":"A proposal that has been made."},{"word":"EXTRA","pos":"adjective","def":"(not comparable) Beyond what is due, usual, expected, or necessary; extraneous; additional; supernumerary."}]
+        },
+        {
+          "id": 903,
+          "difficulty": "Hard",
+          "solutionGrid": [
+            ["B","R","O","T","H"],
+            ["L",null,"B",null,"A"],
+            ["E","W","E","R","S"],
+            ["N",null,"S",null,"T"],
+            ["D","I","E","N","E"]
+          ],
+          "staticCells": [
+            [true,false,false,true,true],
+            [false,null,true,null,true],
+            [false,true,false,false,false],
+            [false,null,false,null,false],
+            [true,true,true,false,true]
+          ],
+          "words": ["BROTH","EWERS","DIENE","BLEND","OBESE","HASTE"],
+          "definitions": [{"word":"BROTH","pos":"noun","def":"(uncountable) Water in which food (meat, vegetable, etc.) has been boiled."},{"word":"EWERS","pos":"noun","def":"plural of ewer"},{"word":"DIENE","pos":"noun","def":"(organic chemistry) An organic compound, especially a hydrocarbon, containing two double bonds."},{"word":"BLEND","pos":"noun","def":"A mixture of two or more things."},{"word":"OBESE","pos":"adjective","def":"Extremely overweight, especially: weighing more than 20% (for men) or 25% (for women) over their conventionally ideal weight determined by height and build; or, having a body mass index over 30 kg/m²."},{"word":"HASTE","pos":"noun","def":"Speed; swiftness; dispatch."}]
+        }
+      ]
+    },
+    "2027-01-16": {
+      "griddleNumber": 321,
+      "puzzles": [
+        {
+          "id": 904,
+          "difficulty": "Easy",
+          "solutionGrid": [
+            ["T","R","I","E","D"],
+            ["O",null,"D",null,"I"],
+            ["U","S","E","R","S"],
+            ["G",null,"A",null,"C"],
+            ["H","E","L","L","O"]
+          ],
+          "staticCells": [
+            [true,true,false,true,true],
+            [true,null,true,null,true],
+            [false,true,true,true,true],
+            [false,null,false,null,false],
+            [true,false,true,false,true]
+          ],
+          "words": ["TRIED","USERS","HELLO","TOUGH","IDEAL","DISCO"],
+          "definitions": [{"word":"TRIED","pos":"adjective","def":"Tested, hence, proven to be firm or reliable."},{"word":"USERS","pos":"noun","def":"plural of user"},{"word":"HELLO","pos":"interjection","def":"A greeting (salutation) said when meeting someone or acknowledging someone’s arrival or presence."},{"word":"TOUGH","pos":"adjective","def":"Of a material, strong and resilient; sturdy."},{"word":"IDEAL","pos":"adjective","def":"Pertaining to ideas, or to a given idea."},{"word":"DISCO","pos":"noun","def":"(countable, now UK, slightly dated) Clipping of discotheque (“nightclub for dancing”)."}]
+        },
+        {
+          "id": 905,
+          "difficulty": "Medium",
+          "solutionGrid": [
+            ["B","L","U","R","B"],
+            ["A",null,"S",null,"A"],
+            ["T","R","U","E","R"],
+            ["C",null,"A",null,"G"],
+            ["H","A","L","V","E"]
+          ],
+          "staticCells": [
+            [true,true,true,false,true],
+            [true,null,false,null,false],
+            [false,false,true,true,false],
+            [false,null,true,null,true],
+            [true,false,false,false,true]
+          ],
+          "words": ["BLURB","TRUER","HALVE","BATCH","USUAL","BARGE"],
+          "definitions": [{"word":"BLURB","pos":"noun","def":"A short description of a book, film, or other work, written and used for promotional purposes."},{"word":"TRUER","pos":"adjective","def":"comparative form of true: more true"},{"word":"HALVE","pos":"verb","def":"(transitive) To reduce to half the original amount."},{"word":"BATCH","pos":"noun","def":"The quantity of bread or other baked goods baked at one time."},{"word":"USUAL","pos":"adjective","def":"Most commonly occurring; typical."},{"word":"BARGE","pos":"noun","def":"(nautical) A large flat-bottomed towed or self-propelled boat used mainly for river and canal transport of heavy goods or bulk cargo."}]
+        },
+        {
+          "id": 906,
+          "difficulty": "Hard",
+          "solutionGrid": [
+            ["P","A","P","E","R"],
+            ["A",null,"L",null,"A"],
+            ["L","E","A","N","T"],
+            ["E",null,"N",null,"T"],
+            ["R","E","E","F","Y"]
+          ],
+          "staticCells": [
+            [false,true,false,true,false],
+            [true,null,true,null,true],
+            [false,false,true,false,true],
+            [true,null,false,null,false],
+            [false,true,false,false,true]
+          ],
+          "words": ["PAPER","LEANT","REEFY","PALER","PLANE","RATTY"],
+          "definitions": [{"word":"PAPER","pos":"noun","def":"A sheet material typically used for writing on or printing on (or as a non-waterproof container), usually made by draining cellulose fibres from a suspension in water."},{"word":"LEANT","pos":"verb","def":"(chiefly UK) simple past and past participle of lean"},{"word":"REEFY","pos":"adjective","def":"containing reefs."},{"word":"PALER","pos":"adjective","def":"comparative form of pale: more pale"},{"word":"PLANE","pos":"adjective","def":"Of a surface: flat or level."},{"word":"RATTY","pos":"adjective","def":"Resembling or characteristic of a rat; ratlike."}]
+        }
+      ]
+    },
+    "2027-01-17": {
+      "griddleNumber": 322,
+      "puzzles": [
+        {
+          "id": 907,
+          "difficulty": "Easy",
+          "solutionGrid": [
+            ["F","A","I","N","T"],
+            ["E",null,"M",null,"O"],
+            ["T","R","A","C","T"],
+            ["U",null,"G",null,"A"],
+            ["S","M","E","L","L"]
+          ],
+          "staticCells": [
+            [true,true,true,true,true],
+            [false,null,true,null,false],
+            [true,false,true,true,false],
+            [true,null,true,null,false],
+            [true,false,false,true,true]
+          ],
+          "words": ["FAINT","TRACT","SMELL","FETUS","IMAGE","TOTAL"],
+          "definitions": [{"word":"FAINT","pos":"adjective","def":"(of a being) Lacking strength; weak; languid; inclined to lose consciousness"},{"word":"TRACT","pos":"noun","def":"An area or expanse."},{"word":"SMELL","pos":"noun","def":"A sensation, pleasant or unpleasant, detected by inhaling air (or, the case of water-breathing animals, water) carrying airborne molecules of a substance."},{"word":"FETUS","pos":"noun","def":"An unborn or unhatched vertebrate showing signs of the mature animal."},{"word":"IMAGE","pos":"noun","def":"A visual or other representation of the external form of something in art."},{"word":"TOTAL","pos":"noun","def":"An amount obtained by the addition of smaller amounts."}]
+        },
+        {
+          "id": 908,
+          "difficulty": "Medium",
+          "solutionGrid": [
+            ["S","H","A","M","E"],
+            ["L",null,"D",null,"R"],
+            ["A","G","A","P","E"],
+            ["N",null,"G",null,"C"],
+            ["T","H","E","F","T"]
+          ],
+          "staticCells": [
+            [true,false,true,true,true],
+            [true,null,true,null,true],
+            [true,false,true,false,true],
+            [false,null,false,null,false],
+            [false,true,false,true,false]
+          ],
+          "words": ["SHAME","AGAPE","THEFT","SLANT","ADAGE","ERECT"],
+          "definitions": [{"word":"SHAME","pos":"noun","def":"An uncomfortable or painful feeling due to recognition or consciousness of one's own impropriety or dishonor, or something being exposed that should have been kept private."},{"word":"AGAPE","pos":"adjective","def":"In a state of astonishment, wonder, expectation, or eager attention; as with mouth hanging open."},{"word":"THEFT","pos":"noun","def":"The act of stealing property."},{"word":"SLANT","pos":"noun","def":"A slope; an incline, inclination."},{"word":"ADAGE","pos":"noun","def":"An old saying which has obtained credit by long use."},{"word":"ERECT","pos":"adjective","def":"Upright; vertical or reaching broadly upwards."}]
+        },
+        {
+          "id": 909,
+          "difficulty": "Hard",
+          "solutionGrid": [
+            ["P","A","N","I","C"],
+            ["I",null,"I",null,"A"],
+            ["P","I","N","O","T"],
+            ["E",null,"N",null,"C"],
+            ["R","A","Y","A","H"]
+          ],
+          "staticCells": [
+            [true,false,false,true,true],
+            [true,null,true,null,false],
+            [false,false,true,false,false],
+            [false,null,true,null,true],
+            [false,false,false,true,true]
+          ],
+          "words": ["PANIC","PINOT","RAYAH","PIPER","NINNY","CATCH"],
+          "definitions": [{"word":"PANIC","pos":"adjective","def":"(Greek mythology, archaic) Alternative letter-case form of Panic (“pertaining to the Greek god Pan”)."},{"word":"PINOT","pos":"noun","def":"Any of several grape varieties grown in Europe and North America."},{"word":"RAYAH","pos":"noun","def":"(derogatory) A member of the tax-paying lower class of Ottoman society."},{"word":"PIPER","pos":"noun","def":"A musician who plays a pipe."},{"word":"NINNY","pos":"noun","def":"(informal) A silly or foolish person."},{"word":"CATCH","pos":"noun","def":"(countable) The act of seizing or capturing."}]
+        }
+      ]
+    },
+    "2027-01-18": {
+      "griddleNumber": 323,
+      "puzzles": [
+        {
+          "id": 910,
+          "difficulty": "Easy",
+          "solutionGrid": [
+            ["C","R","A","W","L"],
+            ["R",null,"L",null,"I"],
+            ["O","C","E","A","N"],
+            ["W",null,"R",null,"E"],
+            ["D","E","T","E","R"]
+          ],
+          "staticCells": [
+            [true,false,true,false,true],
+            [false,null,true,null,true],
+            [true,true,true,false,false],
+            [false,null,true,null,true],
+            [true,false,false,false,true]
+          ],
+          "words": ["CRAWL","OCEAN","DETER","CROWD","ALERT","LINER"],
+          "definitions": [{"word":"CRAWL","pos":"verb","def":"(intransitive) To move by dragging one's body along or close to a surface, like a worm or insect, or on one's hands and knees, like a human baby."},{"word":"OCEAN","pos":"noun","def":"(countable) One of the large bodies of water separating the continents."},{"word":"DETER","pos":"verb","def":"(transitive) To prevent something from happening."},{"word":"CROWD","pos":"verb","def":"(intransitive) To press forward; to advance by pushing."},{"word":"ALERT","pos":"adjective","def":"Attentive; awake; on guard."},{"word":"LINER","pos":"noun","def":"Someone who fits a lining to something."}]
+        },
+        {
+          "id": 911,
+          "difficulty": "Medium",
+          "solutionGrid": [
+            ["F","R","I","S","K"],
+            ["R",null,"R",null,"N"],
+            ["O","Z","O","N","E"],
+            ["N",null,"N",null,"A"],
+            ["T","O","Y","E","D"]
+          ],
+          "staticCells": [
+            [true,true,false,true,true],
+            [false,null,false,null,true],
+            [false,false,true,false,true],
+            [true,null,false,null,false],
+            [true,false,true,true,true]
+          ],
+          "words": ["FRISK","OZONE","TOYED","FRONT","IRONY","KNEAD"],
+          "definitions": [{"word":"FRISK","pos":"adjective","def":"(archaic) Lively; brisk."},{"word":"OZONE","pos":"noun","def":"(inorganic chemistry) An allotrope of oxygen (symbol O₃) having three atoms in the molecule instead of the usual two; it is a toxic gas, generated from oxygen by electrical discharge."},{"word":"TOYED","pos":"verb","def":"simple past and past participle of toy"},{"word":"FRONT","pos":"noun","def":"The foremost side of something or the end that faces the direction it normally moves."},{"word":"IRONY","pos":"noun","def":"(rhetoric) The quality of a statement that, when taken in context, may actually mean something different from, or the opposite of, what is written literally; the use of words expressing something other than their literal intention, often in a humorous context."},{"word":"KNEAD","pos":"verb","def":"(transitive) To work and press into a mass, usually with the hands; especially, to work, as by repeated pressure with the knuckles, into a well mixed mass, the materials of bread, cake, etc."}]
+        },
+        {
+          "id": 912,
+          "difficulty": "Hard",
+          "solutionGrid": [
+            ["A","B","U","S","E"],
+            ["N",null,"S",null,"L"],
+            ["G","R","U","F","F"],
+            ["R",null,"R",null,"I"],
+            ["Y","U","P","O","N"]
+          ],
+          "staticCells": [
+            [false,true,false,true,false],
+            [false,null,false,null,false],
+            [true,true,true,false,false],
+            [true,null,false,null,true],
+            [false,false,true,false,true]
+          ],
+          "words": ["ABUSE","GRUFF","YUPON","ANGRY","USURP","ELFIN"],
+          "definitions": [{"word":"ABUSE","pos":"noun","def":"Improper treatment or usage; application to a wrong or bad purpose; an unjust, corrupt or wrongful practice or custom."},{"word":"GRUFF","pos":"adjective","def":"having a rough, surly, and harsh demeanor and nature."},{"word":"YUPON","pos":"noun","def":"(now uncommon) Alternative form of yaupon."},{"word":"ANGRY","pos":"adjective","def":"Displaying or feeling anger."},{"word":"USURP","pos":"verb","def":"To seize and hold or use (powers, an office, a coat of arms, a right or copyright, etc) from another, without right (usually by illegitimate means)."},{"word":"ELFIN","pos":"noun","def":"An elf; an inhabitant of fairy-land."}]
+        }
+      ]
+    },
+    "2027-01-19": {
+      "griddleNumber": 324,
+      "puzzles": [
+        {
+          "id": 913,
+          "difficulty": "Easy",
+          "solutionGrid": [
+            ["S","H","A","P","E"],
+            ["T",null,"B",null,"V"],
+            ["O","X","I","D","E"],
+            ["V",null,"D",null,"N"],
+            ["E","L","E","C","T"]
+          ],
+          "staticCells": [
+            [true,true,true,true,true],
+            [false,null,true,null,false],
+            [false,true,true,false,false],
+            [false,null,true,null,false],
+            [true,true,true,true,true]
+          ],
+          "words": ["SHAPE","OXIDE","ELECT","STOVE","ABIDE","EVENT"],
+          "definitions": [{"word":"SHAPE","pos":"noun","def":"The status or condition of something"},{"word":"OXIDE","pos":"noun","def":"(chemistry) A binary chemical compound of oxygen with another chemical element."},{"word":"ELECT","pos":"noun","def":"One chosen or set apart."},{"word":"STOVE","pos":"noun","def":"A heater, a closed apparatus to burn fuel for the warming of a room."},{"word":"ABIDE","pos":"verb","def":"(transitive) To endure without yielding; to withstand."},{"word":"EVENT","pos":"noun","def":"An occurrence; something that happens."}]
+        },
+        {
+          "id": 914,
+          "difficulty": "Medium",
+          "solutionGrid": [
+            ["C","O","V","E","N"],
+            ["L",null,"I",null,"I"],
+            ["A","D","O","R","N"],
+            ["S",null,"L",null,"J"],
+            ["P","L","A","Z","A"]
+          ],
+          "staticCells": [
+            [true,true,true,true,true],
+            [false,null,false,null,true],
+            [false,false,true,false,false],
+            [false,null,true,null,true],
+            [true,false,false,false,true]
+          ],
+          "words": ["COVEN","ADORN","PLAZA","CLASP","VIOLA","NINJA"],
+          "definitions": [{"word":"COVEN","pos":"noun","def":"A nunnery, a convent."},{"word":"ADORN","pos":"verb","def":"To make more beautiful and attractive; to decorate."},{"word":"PLAZA","pos":"noun","def":"A town's public square."},{"word":"CLASP","pos":"noun","def":"(countable) A device with interlocking parts used for fastening things together, such as a fastener or a holder."},{"word":"VIOLA","pos":"noun","def":"(botany) Any of several flowering plants, of the genus Viola, including the violets and pansies."},{"word":"NINJA","pos":"noun","def":"(historical, martial arts) One trained in ninjutsu, especially one used for espionage, assassination, and other tasks requiring stealth during Japan's shogunate period."}]
+        },
+        {
+          "id": 915,
+          "difficulty": "Hard",
+          "solutionGrid": [
+            ["B","E","I","N","G"],
+            ["R",null,"N",null,"I"],
+            ["A","L","T","A","R"],
+            ["W",null,"R",null,"L"],
+            ["N","O","O","K","Y"]
+          ],
+          "staticCells": [
+            [false,false,false,true,false],
+            [true,null,false,null,false],
+            [false,false,true,true,false],
+            [false,null,true,null,true],
+            [true,false,false,true,true]
+          ],
+          "words": ["BEING","ALTAR","NOOKY","BRAWN","INTRO","GIRLY"],
+          "definitions": [{"word":"BEING","pos":"verb","def":"present participle and gerund of be"},{"word":"ALTAR","pos":"noun","def":"A table or similar flat-topped structure used for religious rites."},{"word":"NOOKY","pos":"noun","def":"Alternative spelling of nookie."},{"word":"BRAWN","pos":"noun","def":"Strong muscles or lean flesh, especially of the arm, leg or thumb."},{"word":"INTRO","pos":"noun","def":"(informal) An introduction."},{"word":"GIRLY","pos":"adjective","def":"Characteristic of a stereotypical girl, very effeminate, gentle; unmasculine."}]
+        }
+      ]
+    },
+    "2027-01-20": {
+      "griddleNumber": 325,
+      "puzzles": [
+        {
+          "id": 916,
+          "difficulty": "Easy",
+          "solutionGrid": [
+            ["S","T","O","R","E"],
+            ["W",null,"M",null,"S"],
+            ["O","P","E","N","S"],
+            ["R",null,"G",null,"A"],
+            ["D","I","A","R","Y"]
+          ],
+          "staticCells": [
+            [true,true,false,true,true],
+            [true,null,false,null,false],
+            [true,true,true,false,false],
+            [false,null,true,null,false],
+            [true,false,false,false,true]
+          ],
+          "words": ["STORE","OPENS","DIARY","SWORD","OMEGA","ESSAY"],
+          "definitions": [{"word":"STORE","pos":"noun","def":"A place where items may be accumulated or routinely kept."},{"word":"OPENS","pos":"noun","def":"plural of open"},{"word":"DIARY","pos":"noun","def":"A daily log of experiences, especially those of the writer."},{"word":"SWORD","pos":"noun","def":"(countable) A long bladed weapon with a grip and typically a pommel and crossguard (together forming a hilt), which is designed to cut, stab, slash and/or hack."},{"word":"OMEGA","pos":"noun","def":"The twenty-fourth letter of the Classical and the Modern Greek alphabet, and the twenty-eighth letter of the Old and the Ancient Greek alphabet, i.e. the last letter of every Greek alphabet. Uppercase version: Ω; lowercase: ω."},{"word":"ESSAY","pos":"noun","def":"(publishing) A written composition of moderate length, exploring a particular issue or subject."}]
+        },
+        {
+          "id": 917,
+          "difficulty": "Medium",
+          "solutionGrid": [
+            ["M","O","D","E","L"],
+            ["U",null,"I",null,"O"],
+            ["R","E","N","E","W"],
+            ["A",null,"G",null,"L"],
+            ["L","O","O","P","Y"]
+          ],
+          "staticCells": [
+            [true,false,true,true,false],
+            [true,null,true,null,false],
+            [false,false,true,false,false],
+            [false,null,true,null,false],
+            [true,true,true,true,true]
+          ],
+          "words": ["MODEL","RENEW","LOOPY","MURAL","DINGO","LOWLY"],
+          "definitions": [{"word":"MODEL","pos":"noun","def":"A person who poses as a subject or visual reference for an artist."},{"word":"RENEW","pos":"verb","def":"(transitive) To make (something) new again; to restore to freshness or original condition."},{"word":"LOOPY","pos":"adjective","def":"Having loops."},{"word":"MURAL","pos":"noun","def":"A large painting, usually drawn on a wall."},{"word":"DINGO","pos":"noun","def":"A wild dog native to Australia (Canis familiaris, Canis familiaris dingo, Canis dingo, or Canis lupus dingo)."},{"word":"LOWLY","pos":"adjective","def":"Not high; not elevated in place; low."}]
+        },
+        {
+          "id": 918,
+          "difficulty": "Hard",
+          "solutionGrid": [
+            ["S","T","O","R","Y"],
+            ["C",null,"U",null,"A"],
+            ["O","P","T","I","C"],
+            ["L",null,"D",null,"H"],
+            ["D","R","O","P","T"]
+          ],
+          "staticCells": [
+            [true,false,true,true,true],
+            [false,null,false,null,false],
+            [false,false,false,true,false],
+            [false,null,false,null,false],
+            [true,true,true,false,true]
+          ],
+          "words": ["STORY","OPTIC","DROPT","SCOLD","OUTDO","YACHT"],
+          "definitions": [{"word":"STORY","pos":"noun","def":"An account of real or fictional events."},{"word":"OPTIC","pos":"adjective","def":"(relational) Of, or relating to the eye or to vision."},{"word":"DROPT","pos":"verb","def":"Obsolete spelling of dropped; simple past and past participle of drop."},{"word":"SCOLD","pos":"noun","def":"A person who habitually scolds, in particular a troublesome and angry woman."},{"word":"OUTDO","pos":"verb","def":"(transitive) To excel; go beyond in performance; surpass."},{"word":"YACHT","pos":"noun","def":"(nautical) A slick and light ship for making pleasure trips or racing on water, having sails but often motor-powered. At times used as a residence offshore on a dock."}]
+        }
+      ]
+    },
+    "2027-01-21": {
+      "griddleNumber": 326,
+      "puzzles": [
+        {
+          "id": 919,
+          "difficulty": "Easy",
+          "solutionGrid": [
+            ["U","T","T","E","R"],
+            ["N",null,"H",null,"O"],
+            ["D","O","I","N","G"],
+            ["E",null,"E",null,"E"],
+            ["R","E","F","E","R"]
+          ],
+          "staticCells": [
+            [true,true,false,false,true],
+            [true,null,false,null,false],
+            [false,true,true,false,false],
+            [false,null,true,null,false],
+            [true,true,false,true,true]
+          ],
+          "words": ["UTTER","DOING","REFER","UNDER","THIEF","ROGER"],
+          "definitions": [{"word":"UTTER","pos":"adjective","def":"To the furthest or most extreme extent; absolute, complete, total, unconditional."},{"word":"DOING","pos":"verb","def":"present participle and gerund of do"},{"word":"REFER","pos":"verb","def":"(transitive) To direct the attention of (someone toward something)."},{"word":"UNDER","pos":"preposition","def":"Beneath; below; at or to the bottom of, or the area covered or surmounted by."},{"word":"THIEF","pos":"noun","def":"One who carries out a theft."},{"word":"ROGER","pos":"interjection","def":"(radio telecommunications, procedure word) Received (used in radio communications to acknowledge that a message has been received and understood)"}]
+        },
+        {
+          "id": 920,
+          "difficulty": "Medium",
+          "solutionGrid": [
+            ["A","D","E","P","T"],
+            ["N",null,"Q",null,"O"],
+            ["G","O","U","R","D"],
+            ["S",null,"A",null,"A"],
+            ["T","A","L","L","Y"]
+          ],
+          "staticCells": [
+            [true,false,true,true,true],
+            [true,null,false,null,false],
+            [true,false,true,true,false],
+            [false,null,true,null,false],
+            [true,false,true,false,true]
+          ],
+          "words": ["ADEPT","GOURD","TALLY","ANGST","EQUAL","TODAY"],
+          "definitions": [{"word":"ADEPT","pos":"adjective","def":"Well skilled; completely versed; thoroughly proficient."},{"word":"GOURD","pos":"noun","def":"Any of the trailing or climbing vines producing fruit with a hard rind or shell, from the genera Lagenaria and Cucurbita (in Cucurbitaceae)."},{"word":"TALLY","pos":"interjection","def":"(radio, aviation) Target sighted."},{"word":"ANGST","pos":"noun","def":"Emotional turmoil; painful sadness; anguish."},{"word":"EQUAL","pos":"adjective","def":"(not comparable) The same in one or more respects."},{"word":"TODAY","pos":"adverb","def":"On the current day or date."}]
+        },
+        {
+          "id": 921,
+          "difficulty": "Hard",
+          "solutionGrid": [
+            ["F","I","L","M","Y"],
+            ["E",null,"O",null,"E"],
+            ["M","O","R","A","L"],
+            ["U",null,"R",null,"K"],
+            ["R","A","Y","A","S"]
+          ],
+          "staticCells": [
+            [true,true,false,false,false],
+            [false,null,false,null,false],
+            [true,true,true,true,true],
+            [true,null,false,null,false],
+            [true,true,false,false,false]
+          ],
+          "words": ["FILMY","MORAL","RAYAS","FEMUR","LORRY","YELKS"],
+          "definitions": [{"word":"FILMY","pos":"adjective","def":"Resembling or made of a thin film; gauzy."},{"word":"MORAL","pos":"adjective","def":"Of or relating to principles of right and wrong in behaviour, especially conforming to principles of rectitude."},{"word":"RAYAS","pos":"noun","def":"plural of raya"},{"word":"FEMUR","pos":"noun","def":"(anatomy) A thighbone."},{"word":"LORRY","pos":"noun","def":"(UK, Ireland, South Asia, India, Africa) A large and heavy motor vehicle designed to carry goods or soldiers; a truck"},{"word":"YELKS","pos":"noun","def":"plural of yelk"}]
+        }
+      ]
+    },
+    "2027-01-22": {
+      "griddleNumber": 327,
+      "puzzles": [
+        {
+          "id": 922,
+          "difficulty": "Easy",
+          "solutionGrid": [
+            ["A","C","T","O","R"],
+            ["B",null,"W",null,"A"],
+            ["O","N","I","O","N"],
+            ["U",null,"S",null,"G"],
+            ["T","I","T","L","E"]
+          ],
+          "staticCells": [
+            [true,true,false,false,true],
+            [true,null,true,null,false],
+            [false,false,true,true,false],
+            [false,null,true,null,false],
+            [true,true,false,true,true]
+          ],
+          "words": ["ACTOR","ONION","TITLE","ABOUT","TWIST","RANGE"],
+          "definitions": [{"word":"ACTOR","pos":"noun","def":"(obsolete, law) Someone who institutes a legal suit; a plaintiff or complainant."},{"word":"ONION","pos":"noun","def":"A monocotyledonous plant (Allium cepa), allied to garlic, used as vegetable and spice."},{"word":"TITLE","pos":"noun","def":"The name of a film, musical piece, painting, or other work of art."},{"word":"ABOUT","pos":"preposition","def":"In a circle around; all round; on every side of; on the outside of; around."},{"word":"TWIST","pos":"noun","def":"A twisting force."},{"word":"RANGE","pos":"noun","def":"A line or series of mountains, buildings, etc."}]
+        },
+        {
+          "id": 923,
+          "difficulty": "Medium",
+          "solutionGrid": [
+            ["M","O","L","A","R"],
+            ["E",null,"A",null,"U"],
+            ["A","M","P","E","D"],
+            ["N",null,"S",null,"D"],
+            ["T","E","E","N","Y"]
+          ],
+          "staticCells": [
+            [true,false,false,true,true],
+            [true,null,true,null,false],
+            [true,true,true,true,false],
+            [true,null,false,null,false],
+            [true,true,false,false,false]
+          ],
+          "words": ["MOLAR","AMPED","TEENY","MEANT","LAPSE","RUDDY"],
+          "definitions": [{"word":"MOLAR","pos":"noun","def":"A back tooth having a broad surface used for grinding one's food."},{"word":"AMPED","pos":"verb","def":"simple past and past participle of amp"},{"word":"TEENY","pos":"adjective","def":"(informal) Very small; tiny."},{"word":"MEANT","pos":"verb","def":"simple past and past participle of mean"},{"word":"LAPSE","pos":"noun","def":"A temporary failure; a slip."},{"word":"RUDDY","pos":"adjective","def":"Reddish in color, especially of the face, fire, or sky."}]
+        },
+        {
+          "id": 924,
+          "difficulty": "Hard",
+          "solutionGrid": [
+            ["S","C","A","R","Y"],
+            ["T",null,"G",null,"U"],
+            ["O","P","I","U","M"],
+            ["O",null,"L",null,"M"],
+            ["P","O","E","S","Y"]
+          ],
+          "staticCells": [
+            [false,true,true,true,false],
+            [false,null,true,null,true],
+            [false,false,false,false,true],
+            [false,null,true,null,false],
+            [true,false,false,false,true]
+          ],
+          "words": ["SCARY","OPIUM","POESY","STOOP","AGILE","YUMMY"],
+          "definitions": [{"word":"SCARY","pos":"adjective","def":"(now chiefly informal) Causing fear or anxiety"},{"word":"OPIUM","pos":"noun","def":"(uncountable) A yellow-brown, addictive narcotic drug obtained from the dried juice of unripe pods of the opium poppy, Papaver somniferum, and containing alkaloids such as morphine, codeine, and papaverine."},{"word":"POESY","pos":"noun","def":"Poetry, or the art of writing poems."},{"word":"STOOP","pos":"noun","def":"A stooping, bent position of the body."},{"word":"AGILE","pos":"adjective","def":"Having the faculty of quick motion in the limbs; apt or ready to move; loose-jointed."},{"word":"YUMMY","pos":"adjective","def":"(colloquial, lighthearted, often childish) Delicious."}]
+        }
+      ]
+    },
+    "2027-01-23": {
+      "griddleNumber": 328,
+      "puzzles": [
+        {
+          "id": 925,
+          "difficulty": "Easy",
+          "solutionGrid": [
+            ["S","O","U","T","H"],
+            ["E",null,"P",null,"E"],
+            ["T","E","S","L","A"],
+            ["U",null,"E",null,"V"],
+            ["P","E","T","T","Y"]
+          ],
+          "staticCells": [
+            [true,true,false,false,true],
+            [true,null,true,null,true],
+            [true,false,true,true,true],
+            [false,null,false,null,false],
+            [true,true,false,false,true]
+          ],
+          "words": ["SOUTH","TESLA","PETTY","SETUP","UPSET","HEAVY"],
+          "definitions": [{"word":"SOUTH","pos":"noun","def":"The direction towards the pole to the right-hand side of someone facing east, specifically 180°, or (on another celestial object) the direction towards the pole lying on the southern side of the invariable plane."},{"word":"TESLA","pos":"noun","def":"In the International System of Units, the derived unit of magnetic flux density or magnetic inductivity."},{"word":"PETTY","pos":"adjective","def":"Having little or no importance."},{"word":"SETUP","pos":"noun","def":"Equipment designed for a particular purpose; an apparatus."},{"word":"UPSET","pos":"adjective","def":"(of a person, predicative only) Angry, distressed, or unhappy"},{"word":"HEAVY","pos":"adjective","def":"(of any physical thing) Having great weight."}]
+        },
+        {
+          "id": 926,
+          "difficulty": "Medium",
+          "solutionGrid": [
+            ["G","L","A","S","S"],
+            ["L",null,"B",null,"U"],
+            ["A","S","Y","L","A"],
+            ["D",null,"S",null,"V"],
+            ["E","N","S","U","E"]
+          ],
+          "staticCells": [
+            [true,false,true,false,true],
+            [true,null,false,null,false],
+            [true,true,true,true,false],
+            [false,null,false,null,false],
+            [true,false,true,true,true]
+          ],
+          "words": ["GLASS","ASYLA","ENSUE","GLADE","ABYSS","SUAVE"],
+          "definitions": [{"word":"GLASS","pos":"noun","def":"(usually uncountable) An amorphous solid, often transparent substance, usually made by melting silica sand with various additives (for most purposes, a mixture of soda, potash and lime is added)."},{"word":"ASYLA","pos":"noun","def":"plural of asylum"},{"word":"ENSUE","pos":"verb","def":"(obsolete, transitive) To follow (a leader, inclination etc.)."},{"word":"GLADE","pos":"noun","def":"An open passage through a wood; a grassy open or cleared space in a forest."},{"word":"ABYSS","pos":"noun","def":"Hell; the bottomless pit; primeval chaos; a confined subterranean ocean."},{"word":"SUAVE","pos":"adjective","def":"Of a person, charming, though often in a manner that is insincere or sophisticated."}]
+        },
+        {
+          "id": 927,
+          "difficulty": "Hard",
+          "solutionGrid": [
+            ["C","A","P","U","T"],
+            ["R",null,"O",null,"I"],
+            ["A","D","U","L","T"],
+            ["C",null,"N",null,"H"],
+            ["K","E","D","G","E"]
+          ],
+          "staticCells": [
+            [false,false,true,true,false],
+            [false,null,true,null,true],
+            [false,true,true,false,false],
+            [false,null,true,null,true],
+            [false,false,false,true,true]
+          ],
+          "words": ["CAPUT","ADULT","KEDGE","CRACK","POUND","TITHE"],
+          "definitions": [{"word":"CAPUT","pos":"noun","def":"(anatomy, archaic) The head."},{"word":"ADULT","pos":"noun","def":"An animal that is full-grown."},{"word":"KEDGE","pos":"noun","def":"(nautical) A small anchor used for warping a vessel."},{"word":"CRACK","pos":"verb","def":"(intransitive) To form cracks."},{"word":"POUND","pos":"noun","def":"A unit of weight in various measurement systems."},{"word":"TITHE","pos":"noun","def":"(archaic) A tenth."}]
+        }
+      ]
+    },
+    "2027-01-24": {
+      "griddleNumber": 329,
+      "puzzles": [
+        {
+          "id": 928,
+          "difficulty": "Easy",
+          "solutionGrid": [
+            ["C","R","A","Z","Y"],
+            ["H",null,"L",null,"E"],
+            ["E","R","I","C","A"],
+            ["S",null,"V",null,"R"],
+            ["T","R","E","E","S"]
+          ],
+          "staticCells": [
+            [true,false,true,true,true],
+            [false,null,false,null,true],
+            [false,false,true,true,false],
+            [false,null,true,null,false],
+            [true,false,true,false,true]
+          ],
+          "words": ["CRAZY","ERICA","TREES","CHEST","ALIVE","YEARS"],
+          "definitions": [{"word":"CRAZY","pos":"adjective","def":"Of unsound mind; insane; demented."},{"word":"ERICA","pos":"noun","def":"Any of many heathers, of the genus Erica, used as garden plants"},{"word":"TREES","pos":"noun","def":"plural of tree"},{"word":"CHEST","pos":"noun","def":"A box, now usually a large strong box with a secure convex lid."},{"word":"ALIVE","pos":"adjective","def":"Having life; living; not dead."},{"word":"YEARS","pos":"noun","def":"plural of year."}]
+        },
+        {
+          "id": 929,
+          "difficulty": "Medium",
+          "solutionGrid": [
+            ["C","O","A","S","T"],
+            ["U",null,"D",null,"I"],
+            ["B","L","O","O","M"],
+            ["I",null,"R",null,"E"],
+            ["C","H","E","E","R"]
+          ],
+          "staticCells": [
+            [true,false,false,true,true],
+            [true,null,false,null,true],
+            [true,true,true,false,false],
+            [true,null,false,null,false],
+            [true,false,false,false,true]
+          ],
+          "words": ["COAST","BLOOM","CHEER","CUBIC","ADORE","TIMER"],
+          "definitions": [{"word":"COAST","pos":"noun","def":"The edge of the land where it meets an ocean, sea, gulf, bay, or large lake."},{"word":"BLOOM","pos":"noun","def":"A blossom; the flower of a plant; an expanded bud."},{"word":"CHEER","pos":"noun","def":"(uncountable) A cheerful attitude; happiness; a good, happy, or positive mood."},{"word":"CUBIC","pos":"adjective","def":"(geometry) Used in the names of units of volume formed by multiplying a unit of length by itself twice."},{"word":"ADORE","pos":"verb","def":"To love deeply; to regard with great devotion."},{"word":"TIMER","pos":"noun","def":"Agent noun of time: someone or something that times."}]
+        },
+        {
+          "id": 930,
+          "difficulty": "Hard",
+          "solutionGrid": [
+            ["T","R","E","N","D"],
+            ["R",null,"V",null,"R"],
+            ["U","S","A","G","E"],
+            ["C",null,"D",null,"S"],
+            ["K","H","E","T","S"]
+          ],
+          "staticCells": [
+            [false,false,true,true,true],
+            [true,null,false,null,false],
+            [true,true,false,false,false],
+            [false,null,false,null,true],
+            [false,true,true,false,true]
+          ],
+          "words": ["TREND","USAGE","KHETS","TRUCK","EVADE","DRESS"],
+          "definitions": [{"word":"TREND","pos":"noun","def":"An inclination in a particular direction."},{"word":"USAGE","pos":"noun","def":"Habit, practice."},{"word":"KHETS","pos":"noun","def":"plural of khet"},{"word":"TRUCK","pos":"noun","def":"A small wheel or roller, specifically the wheel of a gun carriage."},{"word":"EVADE","pos":"verb","def":"(transitive) To get away from by cunning; to avoid by using dexterity, subterfuge, address, or ingenuity; to cleverly escape from."},{"word":"DRESS","pos":"verb","def":"To put clothes (or, formerly, armour) on (oneself or someone, a doll, a mannequin, etc.); to clothe."}]
+        }
+      ]
+    },
+    "2027-01-25": {
+      "griddleNumber": 330,
+      "puzzles": [
+        {
+          "id": 931,
+          "difficulty": "Easy",
+          "solutionGrid": [
+            ["P","U","P","I","L"],
+            ["E",null,"R",null,"U"],
+            ["A","L","I","G","N"],
+            ["C",null,"N",null,"C"],
+            ["H","A","T","C","H"]
+          ],
+          "staticCells": [
+            [true,false,true,true,true],
+            [false,null,false,null,false],
+            [false,true,true,true,true],
+            [false,null,true,null,false],
+            [true,false,true,false,true]
+          ],
+          "words": ["PUPIL","ALIGN","HATCH","PEACH","PRINT","LUNCH"],
+          "definitions": [{"word":"PUPIL","pos":"noun","def":"(dated outside UK) A learner at a school under the supervision of a teacher."},{"word":"ALIGN","pos":"verb","def":"(intransitive) To form a line; to fall into line."},{"word":"HATCH","pos":"noun","def":"A horizontal door in a floor or ceiling."},{"word":"PEACH","pos":"noun","def":"(countable) Any tree of species Prunus persica, native to China and now widely cultivated throughout temperate regions, having pink flowers and edible fruit."},{"word":"PRINT","pos":"adjective","def":"Of, relating to, or writing for printed publications."},{"word":"LUNCH","pos":"noun","def":"A light meal usually eaten around midday, notably when not as main meal of the day."}]
+        },
+        {
+          "id": 932,
+          "difficulty": "Medium",
+          "solutionGrid": [
+            ["C","O","U","C","H"],
+            ["H",null,"N",null,"O"],
+            ["A","L","T","E","R"],
+            ["F",null,"I",null,"N"],
+            ["F","I","E","R","Y"]
+          ],
+          "staticCells": [
+            [true,true,false,false,true],
+            [true,null,false,null,true],
+            [true,false,true,false,false],
+            [true,null,false,null,false],
+            [true,true,false,true,true]
+          ],
+          "words": ["COUCH","ALTER","FIERY","CHAFF","UNTIE","HORNY"],
+          "definitions": [{"word":"COUCH","pos":"noun","def":"(Canada, US, Australia, Ireland) An item of furniture, often upholstered, for the comfortable seating of more than one person; a sofa."},{"word":"ALTER","pos":"verb","def":"(ambitransitive) To change the form or structure of."},{"word":"FIERY","pos":"adjective","def":"Of or relating to fire."},{"word":"CHAFF","pos":"noun","def":"The inedible parts of a grain-producing plant."},{"word":"UNTIE","pos":"verb","def":"(transitive) To loosen, as something interlaced or knotted; to disengage the parts of."},{"word":"HORNY","pos":"adjective","def":"Hard or bony, like an animal's horn."}]
+        },
+        {
+          "id": 933,
+          "difficulty": "Hard",
+          "solutionGrid": [
+            ["U","M","B","R","A"],
+            ["N",null,"O",null,"L"],
+            ["C","A","N","A","L"],
+            ["L",null,"G",null,"O"],
+            ["E","P","O","X","Y"]
+          ],
+          "staticCells": [
+            [true,false,false,false,false],
+            [false,null,false,null,false],
+            [true,true,false,true,true],
+            [true,null,false,null,true],
+            [true,true,false,false,false]
+          ],
+          "words": ["UMBRA","CANAL","EPOXY","UNCLE","BONGO","ALLOY"],
+          "definitions": [{"word":"UMBRA","pos":"noun","def":"The fully shaded inner region of a shadow cast by an opaque object."},{"word":"CANAL","pos":"noun","def":"An artificial waterway or artificially improved river used for travel, shipping, or irrigation."},{"word":"EPOXY","pos":"adjective","def":"(chemistry) Derived from an epoxide."},{"word":"UNCLE","pos":"noun","def":"The brother or brother-in-law of one’s parent."},{"word":"BONGO","pos":"noun","def":"A striped bovine mammal found in Africa, Tragelaphus eurycerus."},{"word":"ALLOY","pos":"noun","def":"A metal that is a combination of two or more elements, at least one of which is a metal, a base metal."}]
+        }
+      ]
+    },
+    "2027-01-26": {
+      "griddleNumber": 331,
+      "puzzles": [
+        {
+          "id": 934,
+          "difficulty": "Easy",
+          "solutionGrid": [
+            ["G","R","O","U","P"],
+            ["R",null,"R",null,"U"],
+            ["E","A","G","E","R"],
+            ["A",null,"A",null,"S"],
+            ["T","E","N","S","E"]
+          ],
+          "staticCells": [
+            [true,false,true,true,true],
+            [false,null,true,null,true],
+            [false,false,true,true,true],
+            [true,null,true,null,false],
+            [true,false,false,true,true]
+          ],
+          "words": ["GROUP","EAGER","TENSE","GREAT","ORGAN","PURSE"],
+          "definitions": [{"word":"GROUP","pos":"noun","def":"(collective) A number of things or persons being in some relation to one another."},{"word":"EAGER","pos":"adjective","def":"Desirous; keen to do or obtain something."},{"word":"TENSE","pos":"noun","def":"(linguistics, uncountable) The property of indicating the point in time at which an action or state of being occurs or exists."},{"word":"GREAT","pos":"adjective","def":"(often literary, poetic or formal in reference to physical size) Taking up a lot of space; large."},{"word":"ORGAN","pos":"noun","def":"The larger part of an organism, composed of tissues that perform similar functions."},{"word":"PURSE","pos":"noun","def":"A small bag for carrying money."}]
+        },
+        {
+          "id": 935,
+          "difficulty": "Medium",
+          "solutionGrid": [
+            ["F","L","I","R","T"],
+            ["A",null,"T",null,"O"],
+            ["C","O","C","O","A"],
+            ["E",null,"H",null,"S"],
+            ["T","R","Y","S","T"]
+          ],
+          "staticCells": [
+            [true,true,false,true,true],
+            [true,null,false,null,false],
+            [true,true,true,false,false],
+            [false,null,false,null,false],
+            [true,false,true,false,true]
+          ],
+          "words": ["FLIRT","COCOA","TRYST","FACET","ITCHY","TOAST"],
+          "definitions": [{"word":"FLIRT","pos":"noun","def":"A sudden jerk; a quick throw or cast; a darting motion"},{"word":"COCOA","pos":"noun","def":"The dried and partially fermented fatty seeds of the cacao tree from which chocolate is made."},{"word":"TRYST","pos":"noun","def":"A prearranged meeting or assignation, now especially between lovers to meet at a specific place and time."},{"word":"FACET","pos":"noun","def":"Any one of the flat surfaces cut into a gem."},{"word":"ITCHY","pos":"adjective","def":"Characterized by itching. (of a condition)"},{"word":"TOAST","pos":"noun","def":"(chiefly uncountable) Bread that has been toasted (cooked lightly by browning)."}]
+        },
+        {
+          "id": 936,
+          "difficulty": "Hard",
+          "solutionGrid": [
+            ["F","I","F","T","H"],
+            ["L",null,"A",null,"U"],
+            ["O","A","V","E","S"],
+            ["O",null,"O",null,"K"],
+            ["D","E","R","B","Y"]
+          ],
+          "staticCells": [
+            [false,false,true,false,true],
+            [true,null,false,null,true],
+            [true,true,false,false,false],
+            [true,null,false,null,true],
+            [false,false,true,false,false]
+          ],
+          "words": ["FIFTH","OAVES","DERBY","FLOOD","FAVOR","HUSKY"],
+          "definitions": [{"word":"FIFTH","pos":"adjective","def":"The ordinal form of the number five."},{"word":"OAVES","pos":"noun","def":"plural of oaf"},{"word":"DERBY","pos":"noun","def":"Any of several annual horse races."},{"word":"FLOOD","pos":"noun","def":"An overflow of a large amount of water (usually disastrous) from a lake or other body of water due to excessive rainfall or other input of water."},{"word":"FAVOR","pos":"noun","def":"A kind or helpful deed; an instance of voluntarily assisting (someone)."},{"word":"HUSKY","pos":"adjective","def":"Of a voice, hoarse and rough-sounding; throaty."}]
+        }
+      ]
+    },
+    "2027-01-27": {
+      "griddleNumber": 332,
+      "puzzles": [
+        {
+          "id": 937,
+          "difficulty": "Easy",
+          "solutionGrid": [
+            ["W","H","A","R","F"],
+            ["I",null,"R",null,"A"],
+            ["D","I","G","I","T"],
+            ["O",null,"U",null,"A"],
+            ["W","H","E","E","L"]
+          ],
+          "staticCells": [
+            [true,false,false,true,true],
+            [true,null,false,null,true],
+            [false,true,true,true,true],
+            [false,null,false,null,false],
+            [true,false,true,false,true]
+          ],
+          "words": ["WHARF","DIGIT","WHEEL","WIDOW","ARGUE","FATAL"],
+          "definitions": [{"word":"WHARF","pos":"noun","def":"(nautical) An artificial landing place for ships on a riverbank or shore."},{"word":"DIGIT","pos":"noun","def":"(mathematics) A position in a sequence of numerals representing a place value in a positional number system."},{"word":"WHEEL","pos":"noun","def":"A circular device capable of rotating on its axis, facilitating movement or transportation or performing labour in machines."},{"word":"WIDOW","pos":"noun","def":"A person whose spouse is absent:"},{"word":"ARGUE","pos":"verb","def":"To show grounds for concluding (that); to indicate, imply."},{"word":"FATAL","pos":"adjective","def":"(rare, archaic) Proceeding from, or appointed by, fate or destiny."}]
+        },
+        {
+          "id": 938,
+          "difficulty": "Medium",
+          "solutionGrid": [
+            ["S","H","U","S","H"],
+            ["T",null,"R",null,"U"],
+            ["R","E","B","A","R"],
+            ["A",null,"A",null,"R"],
+            ["W","O","N","K","Y"]
+          ],
+          "staticCells": [
+            [true,true,true,false,true],
+            [true,null,false,null,true],
+            [false,true,true,false,false],
+            [false,null,true,null,false],
+            [true,false,true,false,true]
+          ],
+          "words": ["SHUSH","REBAR","WONKY","STRAW","URBAN","HURRY"],
+          "definitions": [{"word":"SHUSH","pos":"verb","def":"(onomatopoeia, intransitive) To be quiet; to keep quiet."},{"word":"REBAR","pos":"noun","def":"(countable) A steel reinforcing bar in a reinforced concrete structure."},{"word":"WONKY","pos":"adjective","def":"Lopsided, misaligned or off-centre."},{"word":"STRAW","pos":"noun","def":"(countable) A dried stalk of a cereal plant."},{"word":"URBAN","pos":"adjective","def":"Of, pertaining to, characteristic of, or happening or located in, a city or town; of, pertaining to, or characteristic of life in such a place, especially when contrasted with the countryside."},{"word":"HURRY","pos":"noun","def":"A rushed action."}]
+        },
+        {
+          "id": 939,
+          "difficulty": "Hard",
+          "solutionGrid": [
+            ["C","L","E","A","T"],
+            ["A",null,"K",null,"W"],
+            ["C","E","I","L","I"],
+            ["H",null,"N",null,"N"],
+            ["E","A","G","R","E"]
+          ],
+          "staticCells": [
+            [true,true,false,true,false],
+            [true,null,false,null,false],
+            [true,false,false,false,false],
+            [false,null,true,null,false],
+            [true,true,true,false,false]
+          ],
+          "words": ["CLEAT","CEILI","EAGRE","CACHE","EKING","TWINE"],
+          "definitions": [{"word":"CLEAT","pos":"noun","def":"A strip of wood or iron fastened on transversely to something in order to give strength, prevent warping, hold position, etc."},{"word":"CEILI","pos":"noun","def":"A social event with traditional Irish or Scottish music and dancing."},{"word":"EAGRE","pos":"adjective","def":"Obsolete form of eager."},{"word":"CACHE","pos":"noun","def":"A store, protected and often hidden in some way, of things that may be required in the future, such that they can be retrieved rapidly."},{"word":"EKING","pos":"noun","def":"The act or process of adding."},{"word":"TWINE","pos":"noun","def":"A twist; a convolution."}]
+        }
+      ]
+    },
+    "2027-01-28": {
+      "griddleNumber": 333,
+      "puzzles": [
+        {
+          "id": 940,
+          "difficulty": "Easy",
+          "solutionGrid": [
+            ["C","I","V","I","C"],
+            ["L",null,"I",null,"H"],
+            ["A","I","S","L","E"],
+            ["M",null,"T",null,"S"],
+            ["P","E","A","K","S"]
+          ],
+          "staticCells": [
+            [true,false,false,true,true],
+            [false,null,true,null,false],
+            [false,true,true,true,true],
+            [false,null,true,null,false],
+            [true,false,false,false,true]
+          ],
+          "words": ["CIVIC","AISLE","PEAKS","CLAMP","VISTA","CHESS"],
+          "definitions": [{"word":"CIVIC","pos":"adjective","def":"Of, relating to, or belonging to a city, a citizen, or citizenship; municipal or civil."},{"word":"AISLE","pos":"noun","def":"A wing of a building, notably in a church separated from the nave proper by piers."},{"word":"PEAKS","pos":"noun","def":"plural of peak"},{"word":"CLAMP","pos":"noun","def":"A brace, band, or clasp for strengthening or holding things that are apart together."},{"word":"VISTA","pos":"noun","def":"A distant view or prospect, especially one seen through some opening, avenue or passage."},{"word":"CHESS","pos":"noun","def":"A board game for two players, each beginning with sixteen chess pieces moving according to fixed rules across a chessboard with the objective to checkmate the opposing king."}]
+        },
+        {
+          "id": 941,
+          "difficulty": "Medium",
+          "solutionGrid": [
+            ["G","O","L","L","Y"],
+            ["L",null,"A",null,"E"],
+            ["A","O","R","T","A"],
+            ["N",null,"V",null,"S"],
+            ["D","E","A","L","T"]
+          ],
+          "staticCells": [
+            [true,false,false,true,true],
+            [true,null,false,null,true],
+            [false,false,true,false,true],
+            [true,null,true,null,false],
+            [true,false,false,false,true]
+          ],
+          "words": ["GOLLY","AORTA","DEALT","GLAND","LARVA","YEAST"],
+          "definitions": [{"word":"GOLLY","pos":"interjection","def":"(minced oath, euphemistic) A mild expression of surprise or enthusiasm."},{"word":"AORTA","pos":"noun","def":"(anatomy) The great artery which carries the blood from the heart to all parts of the body except the lungs; the main trunk of the arterial system."},{"word":"DEALT","pos":"verb","def":"simple past and past participle of deal"},{"word":"GLAND","pos":"noun","def":"(zoology) A specialized cell, group of cells, or organ of endothelial origin in the human or animal body that synthesizes a chemical substance, such as hormones or breast milk, and releases it, often into the bloodstream (endocrine gland) or into cavities inside the body or its outer surface (exocrine gland)."},{"word":"LARVA","pos":"noun","def":"An early stage of growth for insects and some amphibians, in which after hatching from their egg, insects are wingless and resemble a caterpillar or grub, and amphibians lack limbs and resemble fish."},{"word":"YEAST","pos":"noun","def":"An often humid, yellowish froth produced by fermenting malt worts, and used to brew beer, leaven bread, and also used in certain medicines."}]
+        },
+        {
+          "id": 942,
+          "difficulty": "Hard",
+          "solutionGrid": [
+            ["W","H","O","O","P"],
+            ["H",null,"U",null,"E"],
+            ["E","G","G","A","R"],
+            ["L",null,"H",null,"I"],
+            ["P","E","T","A","L"]
+          ],
+          "staticCells": [
+            [false,false,false,false,true],
+            [true,null,false,null,false],
+            [true,true,false,true,false],
+            [false,null,true,null,false],
+            [true,true,false,true,true]
+          ],
+          "words": ["WHOOP","EGGAR","PETAL","WHELP","OUGHT","PERIL"],
+          "definitions": [{"word":"WHOOP","pos":"noun","def":"A loud, eager cry, usually of joy."},{"word":"EGGAR","pos":"noun","def":"Any moth of the family Lasiocampidae."},{"word":"PETAL","pos":"noun","def":"(botany) One of the component parts of the corolla of a flower. It applies particularly, but not necessarily only, when the corolla consists of separate parts, that is when the petals are not connately fused. Petals are often brightly colored."},{"word":"WHELP","pos":"noun","def":"A young offspring of a various carnivores (canid, ursid, felid, pinniped), especially of a dog or a wolf, the young of a bear or similar mammal (lion, tiger, seal); a pup, wolf cub."},{"word":"OUGHT","pos":"verb","def":"(obsolete) simple past of owe"},{"word":"PERIL","pos":"noun","def":"A situation of serious and immediate danger."}]
+        }
+      ]
+    },
+    "2027-01-29": {
+      "griddleNumber": 334,
+      "puzzles": [
+        {
+          "id": 943,
+          "difficulty": "Easy",
+          "solutionGrid": [
+            ["D","R","E","A","M"],
+            ["E",null,"N",null,"E"],
+            ["V","I","V","I","D"],
+            ["I",null,"O",null,"A"],
+            ["L","O","Y","A","L"]
+          ],
+          "staticCells": [
+            [true,true,false,false,true],
+            [false,null,true,null,true],
+            [false,true,true,true,false],
+            [true,null,true,null,false],
+            [true,false,true,false,true]
+          ],
+          "words": ["DREAM","VIVID","LOYAL","DEVIL","ENVOY","MEDAL"],
+          "definitions": [{"word":"DREAM","pos":"noun","def":"Imaginary events seen in the mind while sleeping."},{"word":"VIVID","pos":"adjective","def":"(of perception) Clear, detailed, or powerful."},{"word":"LOYAL","pos":"adjective","def":"Having or demonstrating undivided and constant support for someone or something."},{"word":"DEVIL","pos":"name","def":"(theology) The chief devil; Satan."},{"word":"ENVOY","pos":"noun","def":"(law) A diplomatic agent of the second rank, next in status after an ambassador."},{"word":"MEDAL","pos":"noun","def":"A stamped metal disc used as a personal ornament, a charm, or a religious object."}]
+        },
+        {
+          "id": 944,
+          "difficulty": "Medium",
+          "solutionGrid": [
+            ["T","R","U","S","S"],
+            ["R",null,"L",null,"E"],
+            ["A","C","T","E","D"],
+            ["I",null,"R",null,"A"],
+            ["T","W","A","I","N"]
+          ],
+          "staticCells": [
+            [true,true,false,true,true],
+            [false,null,false,null,true],
+            [false,false,true,true,true],
+            [false,null,false,null,true],
+            [true,false,false,false,true]
+          ],
+          "words": ["TRUSS","ACTED","TWAIN","TRAIT","ULTRA","SEDAN"],
+          "definitions": [{"word":"TRUSS","pos":"noun","def":"A bandage and belt used to hold a hernia in place."},{"word":"ACTED","pos":"verb","def":"simple past and past participle of act"},{"word":"TWAIN","pos":"numeral","def":"(dated) Two, as in \"never the twain shall meet.\""},{"word":"TRAIT","pos":"noun","def":"(biology, psychology) An identifying characteristic, habit or trend."},{"word":"ULTRA","pos":"adjective","def":"Extreme; far beyond the norm; fanatical; uncompromising."},{"word":"SEDAN","pos":"noun","def":"An enclosed windowed chair suitable for a single occupant, carried by at least two porters, in equal numbers in front and behind, using wooden rails that passed through metal brackets on the sides of the chair."}]
+        },
+        {
+          "id": 945,
+          "difficulty": "Hard",
+          "solutionGrid": [
+            ["S","T","E","E","D"],
+            ["Y",null,"G",null,"E"],
+            ["N","A","R","I","C"],
+            ["O",null,"E",null,"O"],
+            ["D","O","T","E","R"]
+          ],
+          "staticCells": [
+            [true,false,true,false,false],
+            [true,null,true,null,false],
+            [true,true,false,false,false],
+            [true,null,true,null,false],
+            [false,false,false,false,true]
+          ],
+          "words": ["STEED","NARIC","DOTER","SYNOD","EGRET","DECOR"],
+          "definitions": [{"word":"STEED","pos":"noun","def":"(archaic, poetic) A stallion, especially one used for riding."},{"word":"NARIC","pos":"adjective","def":"Synonym of narial."},{"word":"DOTER","pos":"noun","def":"Synonym of dotard (“old person with impaired intellect”)."},{"word":"SYNOD","pos":"noun","def":"(Christianity) An ecclesiastic council or meeting to consult on church matters."},{"word":"EGRET","pos":"noun","def":"Any of various wading birds of the genera Egretta or Ardea that includes herons, many of which are white or buff, and several of which develop fine plumes during the breeding season."},{"word":"DECOR","pos":"noun","def":"The style of decoration of a room or building."}]
+        }
+      ]
+    },
+    "2027-01-30": {
+      "griddleNumber": 335,
+      "puzzles": [
+        {
+          "id": 946,
+          "difficulty": "Easy",
+          "solutionGrid": [
+            ["C","L","A","I","M"],
+            ["R",null,"G",null,"A"],
+            ["A","R","R","A","Y"],
+            ["F",null,"E",null,"B"],
+            ["T","H","E","R","E"]
+          ],
+          "staticCells": [
+            [true,true,false,true,true],
+            [false,null,false,null,true],
+            [true,false,true,false,true],
+            [true,null,true,null,false],
+            [true,false,false,false,true]
+          ],
+          "words": ["CLAIM","ARRAY","THERE","CRAFT","AGREE","MAYBE"],
+          "definitions": [{"word":"CLAIM","pos":"noun","def":"A demand of ownership made for something."},{"word":"ARRAY","pos":"noun","def":"Clothing and ornamentation; raiment."},{"word":"THERE","pos":"adverb","def":"(location) In or at a place or location (stated, implied or otherwise indicated) that is perceived to be away from, or at a relative distance from, the speaker (compare here)."},{"word":"CRAFT","pos":"noun","def":"(uncountable, obsolete) Strength; power; might; force ."},{"word":"AGREE","pos":"verb","def":"(intransitive) To be in harmony about an opinion, statement, or action; to have a consistent idea between two or more people."},{"word":"MAYBE","pos":"adverb","def":"Perhaps, possibly."}]
+        },
+        {
+          "id": 947,
+          "difficulty": "Medium",
+          "solutionGrid": [
+            ["T","A","U","N","T"],
+            ["R",null,"S",null,"O"],
+            ["E","T","H","E","R"],
+            ["A",null,"E",null,"S"],
+            ["T","U","R","B","O"]
+          ],
+          "staticCells": [
+            [true,true,false,true,true],
+            [false,null,true,null,true],
+            [false,true,true,true,false],
+            [false,null,false,null,true],
+            [false,false,true,false,true]
+          ],
+          "words": ["TAUNT","ETHER","TURBO","TREAT","USHER","TORSO"],
+          "definitions": [{"word":"TAUNT","pos":"verb","def":"(transitive) To make fun of (someone); to goad (a person) into responding, often in an aggressive manner."},{"word":"ETHER","pos":"noun","def":"(uncountable, literary or poetic) The substance formerly supposed to fill the upper regions of the atmosphere above the clouds, in particular as a medium breathed by deities."},{"word":"TURBO","pos":"noun","def":"(informal) A turbine."},{"word":"TREAT","pos":"verb","def":"(intransitive) To negotiate, discuss terms, bargain (for or with)."},{"word":"USHER","pos":"noun","def":"A person, in a church, cinema etc., who escorts people to their seats."},{"word":"TORSO","pos":"noun","def":"The main part of the (human) body that extends from the neck to the groin, excluding the head and limbs."}]
+        },
+        {
+          "id": 948,
+          "difficulty": "Hard",
+          "solutionGrid": [
+            ["F","E","V","E","R"],
+            ["A",null,"E",null,"O"],
+            ["B","U","R","R","O"],
+            ["L",null,"S",null,"S"],
+            ["E","X","E","R","T"]
+          ],
+          "staticCells": [
+            [false,false,false,false,true],
+            [false,null,false,null,false],
+            [true,true,true,false,false],
+            [true,null,true,null,true],
+            [true,false,false,true,true]
+          ],
+          "words": ["FEVER","BURRO","EXERT","FABLE","VERSE","ROOST"],
+          "definitions": [{"word":"FEVER","pos":"noun","def":"(medicine) A higher than normal body temperature of a person (or, generally, a mammal), usually caused by disease."},{"word":"BURRO","pos":"noun","def":"A small donkey, especially when used as a pack animal or one that is feral and lives in the southwestern United States or northern Mexico."},{"word":"EXERT","pos":"verb","def":"(transitive) To make use of, to apply, especially of something nonmaterial; to bring to bear."},{"word":"FABLE","pos":"noun","def":"A fictitious narrative intended to enforce some useful truth or precept, usually with animals, etc. as characters; an apologue. Prototypically, Aesop's Fables."},{"word":"VERSE","pos":"noun","def":"A poetic form with regular meter and a fixed rhyme scheme."},{"word":"ROOST","pos":"noun","def":"The place where a bird sleeps (usually its nest or a branch)."}]
+        }
+      ]
+    },
+    "2027-01-31": {
+      "griddleNumber": 336,
+      "puzzles": [
+        {
+          "id": 949,
+          "difficulty": "Easy",
+          "solutionGrid": [
+            ["C","H","I","E","F"],
+            ["R",null,"N",null,"U"],
+            ["A","F","T","E","R"],
+            ["S",null,"E",null,"R"],
+            ["H","A","R","D","Y"]
+          ],
+          "staticCells": [
+            [true,false,false,true,true],
+            [true,null,true,null,true],
+            [true,false,true,false,true],
+            [true,null,false,null,false],
+            [true,true,false,false,true]
+          ],
+          "words": ["CHIEF","AFTER","HARDY","CRASH","INTER","FURRY"],
+          "definitions": [{"word":"CHIEF","pos":"noun","def":"The leader or head of a tribe, organisation, business unit, or other group."},{"word":"AFTER","pos":"adverb","def":"Behind; later in time; following."},{"word":"HARDY","pos":"adjective","def":"Having rugged physical strength; inured to fatigue or hardships."},{"word":"CRASH","pos":"noun","def":"A sudden, intense, loud sound, as made for example by cymbals."},{"word":"INTER","pos":"verb","def":"To bury in a grave."},{"word":"FURRY","pos":"adjective","def":"Covered with fur, or with something resembling fur."}]
+        },
+        {
+          "id": 950,
+          "difficulty": "Medium",
+          "solutionGrid": [
+            ["B","R","O","O","M"],
+            ["L",null,"M",null,"E"],
+            ["E","M","B","E","R"],
+            ["S",null,"R",null,"I"],
+            ["S","M","E","L","T"]
+          ],
+          "staticCells": [
+            [true,true,false,false,true],
+            [false,null,true,null,false],
+            [false,false,true,false,true],
+            [true,null,true,null,false],
+            [true,false,false,true,true]
+          ],
+          "words": ["BROOM","EMBER","SMELT","BLESS","OMBRE","MERIT"],
+          "definitions": [{"word":"BROOM","pos":"noun","def":"(countable) A domestic utensil with fibers bound together at the end of a long handle, used for sweeping."},{"word":"EMBER","pos":"noun","def":"A piece of coal or wood glowing by heat; a hot coal."},{"word":"SMELT","pos":"noun","def":"Any small anadromous fish of the family Osmeridae, found in the Atlantic and Pacific Oceans and in lakes in North America and northern part of Europe."},{"word":"BLESS","pos":"verb","def":"To make something holy by religious rite, sanctify."},{"word":"OMBRE","pos":"noun","def":"A Spanish card game, usually played by three people. It involves forty cards, omitting the ranks of 8, 9 and 10."},{"word":"MERIT","pos":"noun","def":"(countable) A claim to commendation or a reward."}]
+        },
+        {
+          "id": 951,
+          "difficulty": "Hard",
+          "solutionGrid": [
+            ["S","T","E","E","P"],
+            ["H",null,"P",null,"E"],
+            ["A","M","O","U","R"],
+            ["D",null,"C",null,"C"],
+            ["E","P","H","A","H"]
+          ],
+          "staticCells": [
+            [true,false,false,false,true],
+            [true,null,false,null,true],
+            [false,false,true,true,false],
+            [false,null,false,null,true],
+            [false,true,false,false,true]
+          ],
+          "words": ["STEEP","AMOUR","EPHAH","SHADE","EPOCH","PERCH"],
+          "definitions": [{"word":"STEEP","pos":"adjective","def":"Of a near-vertical gradient; of a slope, surface, curve, etc. that proceeds upward or downward at an angle approaching vertical."},{"word":"AMOUR","pos":"noun","def":"Courtship; flirtation."},{"word":"EPHAH","pos":"noun","def":"(historical units of measure) A former Hebrew unit of dry volume (about 23 L)."},{"word":"SHADE","pos":"noun","def":"(uncountable) Darkness where light, particularly sunlight, is blocked."},{"word":"EPOCH","pos":"noun","def":"A particular period of history, or of a person's life, especially one considered noteworthy or remarkable."},{"word":"PERCH","pos":"noun","def":"Any of the three species of spiny-finned freshwater fish in the genus Perca."}]
+        }
+      ]
     }
   }
 }

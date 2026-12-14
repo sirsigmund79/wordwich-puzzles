@@ -1,0 +1,28 @@
+{
+  "date": "2027-01-03",
+  "maxScore": 186,
+  "rounds": [
+    {
+      "round": 1,
+      "startLetter": "m",
+      "endLetter": "h",
+      "passScore": 6,
+      "perfectScore": 35
+    },
+    {
+      "round": 2,
+      "startLetter": "a",
+      "endLetter": "l",
+      "passScore": 8,
+      "perfectScore": 61
+    },
+    {
+      "round": 3,
+      "startLetter": "n",
+      "endLetter": "r",
+      "passScore": 16,
+      "perfectScore": 90
+    }
+  ],
+  "_auto": true
+}
