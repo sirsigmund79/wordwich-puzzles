@@ -1,4 +1,4 @@
-# Six Bites (Test Kitchen)
+# Six Bites
 
 Swipe touching letters on a 4×4 board to find six themed words. A found word bursts and
 letters drop in from above; some words only appear later, and a tile can belong to two words.

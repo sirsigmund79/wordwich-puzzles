@@ -1,4 +1,4 @@
-"""Six Bites: dated puzzles, Dec 3-17 2026. Each puzzle carries cut[7]; the date's weekday picks
+"""Six Bites: dated puzzles from Dec 3 2026. Each puzzle carries cut[7]; the date's weekday picks
 the column, so Monday skips the most filler and Sunday none. A board is redrawn until no
 reachable state at that date's difficulty can spell a slur or a crude word (clean.py).
 Slurs and the like (SEVERE) are never allowed. Mild crude words are avoided for the first
@@ -23,6 +23,14 @@ THEMES = {
  '2026-12-15': ('Pizza night',     ['OLIVE','ONION','BASIL','SAUSAGE','PEPPER','ANCHOVY']),
  '2026-12-16': ('Candy jar',       ['FUDGE','TOFFEE','GUMDROP','TAFFY','CARAMEL','MINTS']),
  '2026-12-17': ('On the farm',     ['TRACTOR','PIGLET','ROOSTER','STABLE','HORSE','SHEEP']),
+ # Dec 18-22 were never published.
+ '2026-12-23': ('Gift wrap',       ['RIBBON','PAPER','TISSUE','BOXES','LABEL','TWINE']),
+ '2026-12-24': ('Santa\'s sleigh', ['DASHER','DANCER','COMET','CUPID','VIXEN','BLITZEN']),
+ '2026-12-25': ('Trim the tree',   ['TINSEL','ANGEL','LIGHTS','GARLAND','BAUBLE','STAND']),
+ '2026-12-26': ('Board game night',['CHESS','DOMINO','CARDS','TOKEN','SPINNER','PUZZLE']),
+ '2026-12-27': ('At the movies',   ['SEQUEL','TICKET','SCREEN','TRAILER','ACTOR','USHER']),
+ '2026-12-28': ('Soup\'s on',      ['CHILI','CHOWDER','RAMEN','BISQUE','GUMBO','BROTH']),
+ '2026-12-29': ('Knitting circle', ['NEEDLE','SCARF','SHAWL','SWEATER','PATTERN','WOOL']),
 }
 
 MILD_TRIES = 40
