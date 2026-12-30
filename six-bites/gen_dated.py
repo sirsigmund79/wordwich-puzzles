@@ -31,6 +31,8 @@ THEMES = {
  '2026-12-27': ('At the movies',   ['SEQUEL','TICKET','SCREEN','TRAILER','ACTOR','USHER']),
  '2026-12-28': ('Soup\'s on',      ['CHILI','CHOWDER','RAMEN','BISQUE','GUMBO','BROTH']),
  '2026-12-29': ('Knitting circle', ['NEEDLE','SCARF','SHAWL','SWEATER','PATTERN','WOOL']),
+ '2026-12-30': ('On the slopes',   ['SKIER','GONDOLA','HELMET','GOGGLES','POWDER','LODGE']),
+ '2026-12-31': ('New Year\'s Eve',  ['BUBBLY','GLITTER','SPARKLE','DANCING','PARTY','TOAST']),
 }
 
 MILD_TRIES = 40
