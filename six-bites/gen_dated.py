@@ -33,13 +33,21 @@ THEMES = {
  '2026-12-29': ('Knitting circle', ['NEEDLE','SCARF','SHAWL','SWEATER','PATTERN','WOOL']),
  '2026-12-30': ('On the slopes',   ['SKIER','GONDOLA','HELMET','GOGGLES','POWDER','LODGE']),
  '2026-12-31': ('New Year\'s Eve',  ['BUBBLY','GLITTER','SPARKLE','DANCING','PARTY','TOAST']),
+ '2027-01-01': ('Resolutions',     ['BUDGET','WORKOUT','JOURNAL','HABIT','SLEEP','GOALS']),
+ '2027-01-02': ('Coffee shop',     ['LATTE','MOCHA','BARISTA','DECAF','FILTER','GRINDER']),
+ '2027-01-03': ('Outer space',     ['PLANET','ORBIT','GALAXY','NEBULA','METEOR','SATURN']),
+ '2027-01-04': ('Desk job',        ['STAPLER','PENCIL','FOLDER','PRINTER','MEMO','ERASER']),
+ '2027-01-05': ('Pasta night',     ['PENNE','RAVIOLI','LASAGNA','ORZO','ROTINI','GNOCCHI']),
+ '2027-01-06': ('Pet shop',        ['KITTEN','PUPPY','GERBIL','TURTLE','BUNNY','FERRET']),
+ '2027-01-07': ('Toolbox',         ['HAMMER','WRENCH','PLIERS','DRILL','CLAMP','NAILS']),
 }
 
 MILD_TRIES = 40
 
 prev = {}
-try: prev = json.load(open('2026.json'))['days']
-except FileNotFoundError: pass
+for y in sorted({d[:4] for d in THEMES}):
+    try: prev.update(json.load(open(f'{y}.json'))['days'])
+    except FileNotFoundError: pass
 out = {}
 for d, (theme, words) in THEMES.items():
     p = prev.get(d)
@@ -51,4 +59,5 @@ for d, (theme, words) in THEMES.items():
         p = make2(theme, words, random.Random(f'{d}-{tries}')); p and p.pop('info')
     print(d, theme, 'kept' if not tries else f'redrawn x{tries}', file=sys.stderr)
     out[d] = p
-json.dump({'days': out}, open('2026.json', 'w'), separators=(',', ':'))
+for y in sorted({d[:4] for d in out}):
+    json.dump({'days': {d: p for d, p in out.items() if d[:4] == y}}, open(f'{y}.json', 'w'), separators=(',', ':'))
